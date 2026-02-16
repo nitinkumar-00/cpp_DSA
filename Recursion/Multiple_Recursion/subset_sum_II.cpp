@@ -10,7 +10,7 @@ void fun(int ind,vector<int>&var,vector<int>&ds,vector<vector<int>>&ans){
    }
 }
 int main() {
-    vector<int>var={1,2,2};
+    vector<int>var={1,1,2,2};
     vector<int>ds;
     vector<vector<int>>ans;
     fun(0,var,ds,ans);
